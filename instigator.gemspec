@@ -16,8 +16,8 @@ Gem::Specification.new do |s|
 
   s.add_development_dependency "bundler", ">= 1.0.0.rc.6"
   s.add_dependency 'thor'
-  s.add_dependency 'activesupport'
-  s.add_dependency 'i18n'
+  s.add_dependency 'activesupport', '~> 3.1.12'
+  s.add_dependency 'i18n', '~> 0.6.6'
   s.add_dependency 'httparty'
   s.add_dependency 'uuid'
   s.add_dependency 'watchr'
